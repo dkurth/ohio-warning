@@ -1,5 +1,7 @@
 # Ohio AWS Region Warning
 
+This is a tiny Firefox extension, vibe-coded for my personal use and amusement. The rest of this readme comes from AI...
+
 Minimal browser extension that shows a warning banner on the AWS Management Console when the console region is **not** `us-east-1` (US East, N. Virginia).
 
 On URLs like `https://{region}.console.aws.amazon.com/...`, if `{region}` is anything other than `us-east-1`, a fixed red banner appears: **WARNING! You may be in Ohio!** You can dismiss it with the × control. All other sites are untouched.
